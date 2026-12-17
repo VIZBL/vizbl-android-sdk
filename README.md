@@ -1,5 +1,7 @@
 # Vizbl Android SDK
 
+Vizbl — AI Room Visualizer & Virtual Try-On for online stores
+
 Vizbl Android SDK allows you to embed a fully interactive AR experience into your Android application and place Vizbl objects in the real world.
 
 The SDK handles AR, placement, interaction, and UI automatically.
