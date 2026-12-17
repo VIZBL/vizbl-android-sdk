@@ -1,5 +1,7 @@
 # Vizbl Android SDK
 
+Vizbl — AI Room Visualizer & Virtual Try-On for online stores
+
 Vizbl Android SDK allows you to embed a fully interactive AR experience into your Android application and place Vizbl objects in the real world.
 
 The SDK handles AR, placement, interaction, and UI automatically.
@@ -14,17 +16,17 @@ The SDK handles AR, placement, interaction, and UI automatically.
 
 ## Installation
 
-The SDK is published to Maven Central. Current version: **0.2**. Minimum Android SDK: 27 (Android 8.1); the device must support ARCore.
+The SDK is published to Maven Central. Current version: **2.0.0**. Minimum Android SDK: 27 (Android 8.1); the device must support ARCore.
 
 Make sure `mavenCentral()` is in your repositories (it is in every project Android Studio creates), then add the dependency to your module's `build.gradle.kts`:
 
 ```kotlin
-implementation("com.vizbl:ar-sdk:0.2")
+implementation("com.vizbl:ar-sdk:2.0.0")
 ```
 
 No tokens or extra repositories are needed. (Older versions were published to GitHub Packages under `com.us.vizbl.ar.sdk:ar-sdk`; that repository still works but is no longer updated.)
 
-The SDK ships ARCore, SceneView and Jetpack Compose as transitive dependencies, so your app must use Compose and target Java 17 or later.
+The SDK ships ARCore, SceneView and Jetpack Compose as transitive dependencies, so your app must use Compose and target Java 21 or later.
 
 ## Minimal integration
 
@@ -32,10 +34,10 @@ The SDK ships ARCore, SceneView and Jetpack Compose as transitive dependencies, 
 
 ```kotlin
 import androidx.compose.runtime.*
-import com.us.vizbl.ar.sdk.api.ARObjectIdentifier
-import com.us.vizbl.ar.sdk.api.ARObjectReference
-import com.us.vizbl.ar.sdk.api.VizblARController
-import com.us.vizbl.ar.sdk.api.VizblARScene
+import com.vizbl.ar.sdk.api.ARObjectIdentifier
+import com.vizbl.ar.sdk.api.ARObjectReference
+import com.vizbl.ar.sdk.api.VizblARController
+import com.vizbl.ar.sdk.api.VizblARScene
 import kotlinx.coroutines.launch
 
 @Composable
